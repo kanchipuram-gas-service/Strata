@@ -1,0 +1,6 @@
+{
+  "name": "Strata",
+  "description": "Design, encode, inspect, benchmark, and query an optimized columnar binary file format for large-scale data processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
